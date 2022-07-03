@@ -15,3 +15,7 @@ At the end, my git commits looked like this:
 ![PicOfVersionControl]()
 
 ## Time Management
+
+
+![TimeTable1](https://i.ibb.co/RjWWcpP/image.png)  
+![TimeTable2](https://i.ibb.co/Q8xNHhC/image.png)
