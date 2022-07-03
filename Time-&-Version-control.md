@@ -1,5 +1,3 @@
-# Time and Version control
-
 ## Version Control
 
 For the version control I used Git Kraken. At the start it was nice to use, it allowed me to save my data & reverting back helped fixing an accidental crash loop so this was one of the first times where I could really rely and see the benefits of using Git!
