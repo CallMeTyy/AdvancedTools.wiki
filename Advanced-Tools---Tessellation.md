@@ -1,5 +1,3 @@
-# Advanced Tools - Tessellation
-
 ![Alt text](https://i.ibb.co/58V8ZFp/Water-Shader.png)
 
 ## Introduction
