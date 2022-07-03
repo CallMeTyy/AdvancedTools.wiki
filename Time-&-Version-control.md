@@ -16,6 +16,9 @@ At the end, my git commits looked like this:
 
 ## Time Management
 
+During the project I kept a timetable (re-used from Personal Portfolio) to keep track of what I did at what date for what time. It vaguely follows git commit messages (although they really are the other way around, git commits follow this) & allow for pinpointing when something was done. I did not spend the full 84 hours on it due to time constraints, but I really went all out on the last few days (as it was really needed). Not everything is perfectly accurate, as I usually rounded it off to half an hour. Some entries were also made the day after, meaning some precision was lost.
+
+(To keep some image quality the images are seperated)
 
 ![TimeTable1](https://i.ibb.co/RjWWcpP/image.png)  
 ![TimeTable2](https://i.ibb.co/Q8xNHhC/image.png)
