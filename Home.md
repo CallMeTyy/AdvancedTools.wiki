@@ -110,7 +110,7 @@ The following tables show all the data gathered:
 
 #### Main Data - Test 2
 
-![MainTable](https://i.ibb.co/PrNHsY4/Main-Table2.png)
+![MainTable](https://i.ibb.co/WyHSNLG/Main-Table2.png)
 
 ##### Tessellation Data - Test 2
 
