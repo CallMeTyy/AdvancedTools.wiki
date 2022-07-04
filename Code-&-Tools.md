@@ -65,3 +65,12 @@ The log uses this script and always calls the "Generate Mesh From Tessellation" 
 
 ![CodeImg5](https://i.ibb.co/QKqTyJ1/image.png)  
 ![CodeImg6](https://i.ibb.co/SB7rKb1/image.png)
+
+## Shader
+
+The code for the shader is relatively simple and is mostly based on the example for Tessellation from Unity. I added some simple vertex offset to simulate waves and added some parameters for controlling them. Furthermore I also changed color based on the sin wave so, even when tessellation is low, I can see where waves are supposed to be.
+
+![image](https://user-images.githubusercontent.com/80900388/177138572-3c16e08e-ab59-4caa-a632-fa29203a06fa.png)  
+![image](https://user-images.githubusercontent.com/80900388/177138654-5e492304-cbda-4a4c-8e3f-5c523b0d6bf5.png)
+
+
