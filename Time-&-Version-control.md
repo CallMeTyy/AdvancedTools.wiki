@@ -10,8 +10,7 @@ Which as you can see has a lot of unpushed changes. I added the commit names of 
 
 At the end, my git commits looked like this:
 
-![image](https://user-images.githubusercontent.com/80900388/177171901-77a3294f-f8af-40bb-b9ed-9e3cbf065589.png)
-
+![image](https://user-images.githubusercontent.com/80900388/177171990-4f70754a-af1d-4daf-9b9a-1b091f01c2d8.png)
 
 ## Time Management
 
