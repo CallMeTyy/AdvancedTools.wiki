@@ -10,7 +10,7 @@ Which as you can see has a lot of unpushed changes. I added the commit names of 
 
 At the end, my git commits looked like this:
 
-![PicOfVersionControl]()
+![image](https://user-images.githubusercontent.com/80900388/177169941-44382860-d6fa-4469-9a7a-6bf63a5bcb34.png)
 
 ## Time Management
 
@@ -19,4 +19,7 @@ During the project I kept a timetable (re-used from Personal Portfolio) to keep 
 (To keep some image quality the images are seperated)
 
 ![TimeTable1](https://i.ibb.co/RjWWcpP/image.png)  
-![TimeTable2](https://i.ibb.co/Q8xNHhC/image.png)
+![TimeTable2](https://i.ibb.co/Q8xNHhC/image.png)  
+![image](https://user-images.githubusercontent.com/80900388/177170630-c3c1ec19-badc-4652-8fea-0ccbba64432a.png)
+
+
