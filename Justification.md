@@ -1,0 +1,10 @@
+Why was this test done? Well, the curiosity started when I learned about Tessellation. Back in the first Personal Portfolio project I had worked on creating water shaders, and this asked for a high triangulated plane mesh. I wondered; could this be done with tessellation?
+
+Later in the year during 3D Rendering we had another, similar issue regarding terrain: it again required a high-triangle mesh. Again I wondered if this could have been achieved with tessellation.
+
+My main issue is that I'm not an artist. Other than creating meshes from code, I have no idea how to create a model. If I want a high triangle mesh, I would usually have to write a special script for it (and that would really only work on planes). For any other shape I would be lost. That is why I wanted to learn more regarding Tessellation, and especially this setup. I first discovered it during the shader testing in the first personal portfolio. It was used to create a sand shader with automatic LODs. It used the simple Unity plane and it felt nice to work with. I wanted to discover more.
+
+During this course I went on to do some research on the subject. This led me to finding Tessellation in many games, although mainly used for adding detail to things like pathing or walls with the help of additional Heightmaps. I also found an interesting article which peaked my interest that proposes using Tessellation to create more realistic terrain maps. It proposes using a fully GPU-depended tessellation to allow for complex terrain generation. The results show that they are able to generate way more detailed meshes, with some costs in terms of performance, but it still shows potential. This was written back in 2012, and it amazes me how far things were back then with tessellation already. This caused me to want to research it even more!
+
+Source:
+Ripolles, O., Ramos, F., Puig-Centelles, A., & Chover, M. (2012). Real-time tessellation of terrain on graphics hardware. Computers & Geosciences, 41, 147–155. https://doi.org/10.1016/j.cageo.2011.08.025
